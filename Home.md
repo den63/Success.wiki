@@ -1,4 +1,3 @@
-Here are my projects.
 
 All projects ( code) which I mentioned in resume are on below link!!.click below link.
 

@@ -2,7 +2,7 @@ Here are my projects.
 
 All projects ( code) which I mentioned in resume are on below link!!
 
-You need to click button "Download Zip" to view  all projects.
+You need to click button "Download Zip" on right side of page to view  all projects.
 
 All projects are in .rar password protected ZIP. 
 
